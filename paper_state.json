@@ -1,13 +1,14 @@
 {
   "start_date": "2026-11-30",
-  "day_number": 5,
-  "portfolio_value": 105.20401482674428,
+  "day_number": 6,
+  "portfolio_value": 113.35259245839649,
   "btc_start_price": 58067.66422443014,
   "trade_log": [
     "2026-11-30: nessuna operazione (nessun segnale valido)",
     "2026-12-02: AVGO (+5.41%) \u2192 \u20ac105.20",
     "2026-12-03: nessuna operazione (nessun segnale valido)",
     "2026-12-04: nessuna operazione (nessun segnale valido)",
-    "2026-12-05: nessuna operazione (nessun segnale valido)"
+    "2026-12-05: nessuna operazione (nessun segnale valido)",
+    "2026-12-06: BITCOIN (+7.96%) \u2192 \u20ac113.35"
   ]
 }
