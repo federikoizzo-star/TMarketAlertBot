@@ -1,11 +1,12 @@
 {
   "start_date": "2026-12-08",
-  "day_number": 3,
-  "portfolio_value": 110.75180912588863,
+  "day_number": 4,
+  "portfolio_value": 116.99876203230534,
   "btc_start_price": 47553.511113984474,
   "trade_log": [
     "2026-12-08: CSCO (+5.77%) \u2192 \u20ac105.56",
     "2026-12-09: ETHEREUM (+5.13%) \u2192 \u20ac110.75",
-    "2026-12-10: nessuna operazione (nessun segnale valido)"
+    "2026-12-10: nessuna operazione (nessun segnale valido)",
+    "2026-12-12: META (+5.85%) \u2192 \u20ac117.00"
   ]
 }
