@@ -1,6 +1,6 @@
 {
   "start_date": "2026-12-08",
-  "day_number": 5,
+  "day_number": 6,
   "portfolio_value": 123.59807415454874,
   "btc_start_price": 47553.511113984474,
   "trade_log": [
@@ -8,6 +8,7 @@
     "2026-12-09: ETHEREUM (+5.13%) \u2192 \u20ac110.75",
     "2026-12-10: nessuna operazione (nessun segnale valido)",
     "2026-12-12: META (+5.85%) \u2192 \u20ac117.00",
-    "2026-12-13: META (+5.85%) \u2192 \u20ac123.60"
+    "2026-12-13: META (+5.85%) \u2192 \u20ac123.60",
+    "2026-12-15: nessuna operazione (nessun segnale valido)"
   ]
 }
